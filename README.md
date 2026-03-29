@@ -1,3 +1,3 @@
 # oss-related-docs
-Japanese
+Japanese\
 ここには OSS 関連のドキュメントを置きます。
